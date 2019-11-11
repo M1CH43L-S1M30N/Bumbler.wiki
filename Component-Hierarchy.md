@@ -5,20 +5,20 @@ Component directory:
     * Main Component
     * Footer
 Routes:
-* /
+* `/`
   + Home
-* /login
+* `/login`
   + `SessionForm`
-* /signup
+* `/signup`
   + `SessionForm`
-* /posts
+* `/posts`
   + `PostIndex`
     * `PostIndexItem`
-* /users/userId
+* `/users/userId`
   + `UserProfileComponent`
   + `PostIndex`
     * `PostIndexItem`
-* /posts/new
+* `/posts/new`
   + `PostForm`
 * /posts/postId
   + `PostShow`

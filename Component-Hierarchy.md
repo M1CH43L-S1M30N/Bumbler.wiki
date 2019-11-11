@@ -28,6 +28,7 @@
   + `CommentIndex`
 * `/posts/postId/comments/:commentId`
   + `CommentShow`
+* `/posts/p
 
 ## Back End Routes
 ### Users

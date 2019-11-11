@@ -4,6 +4,6 @@ Welcome to the Bumbler wiki!
 
 + [MVP List](MVP-List)
 + [Schema](Schema)
-+ [Routes](Routes)
++ [Routes](routes)
 + [Sample State](Sample-State)
 + [Component Hierarchy](Component-Hierarchy)

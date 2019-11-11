@@ -8,6 +8,7 @@
 | session token   | string    | not null                  |
 * has many `posts`
 * has many `comments`
+* has many `likes`
 
 ## posts
 | column name | data type | details                   |

@@ -8,19 +8,19 @@ Routes:
 * /
   + Home
 * /login
-  + Session Form
+  + `SessionForm`
 * /signup
-  + Session Form
+  + `SessionForm`
 * /posts
-  + PostIndex
-    *PostIndexItem
+  + `PostIndex`
+    * `PostIndexItem`
 * /users/userId
-  + UserProfileComponent
-  + PostIndex
-    * PostIndexItem
+  + `UserProfileComponent`
+  + `PostIndex`
+    * `PostIndexItem`
 * /posts/new
-  + PostForm
+  + `PostForm`
 * /posts/postId
-  + PostShow
+  + `PostShow`
 * /posts/postId/edit
-  + PostForm
+  + `PostForm`

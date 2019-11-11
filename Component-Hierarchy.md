@@ -1,11 +1,10 @@
-Component directory:
+### Component directory:
 * Root
   + App
     * Nav Bar
     * Main Component
     * Footer
-<br>
-Routes:
+### Routes:
 * `/`
   + Home
 * `/login`

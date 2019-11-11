@@ -1,10 +1,10 @@
-### Component directory:
+## Component directory:
 * Root
   + App
     * Nav Bar
     * Main Component
     * Footer
-### Routes:
+## Front End Routes:
 * `/`
   + Home
 * `/login`
@@ -24,3 +24,21 @@
   + `PostShow`
 * `/posts/postId/edit`
   + `PostForm`
+
+## Back End Routes
+### Users
+`GET /api/users` -returns all users for search functionality
+`POST /api/users` -sign up
+### Session
+`GET /api/session` -login
+`POST /api/session` -logout
+### Posts
+`GET /api/posts` - returns relevant posts filtered but search params
+`GET /api/posts/:postId` - returns single post
+`POST /api/posts` - creates a post
+`PATCH /api/posts/:postId` - edit a post
+`DELETE /api/posts/postId` - delete a post
+### Likes
+`POST /api/posts/:postId/likes` - likes a post
+`DELETE /api/posts/:postId/likes` - unlike a post
+

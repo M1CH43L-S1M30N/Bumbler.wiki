@@ -4,6 +4,7 @@ Component directory:
     * Nav Bar
     * Main Component
     * Footer
+<br>
 Routes:
 * `/`
   + Home

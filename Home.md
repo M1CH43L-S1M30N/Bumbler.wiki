@@ -6,4 +6,4 @@ Welcome to the Bumbler wiki!
 + [Schema](Schema)
 + [Routes](routes)
 + [Sample State](Sample-State)
-+ [Component Hierarchy and Routes](Component Hierarchy and Routes)
++ [Component Hierarchy and Routes](Component-Hierarchy-and-Routes)

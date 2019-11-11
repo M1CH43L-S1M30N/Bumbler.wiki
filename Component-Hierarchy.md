@@ -11,7 +11,7 @@
   + `SessionForm`
 * `/signup`
   + `SessionForm`
-* `/posts`
+* `/feed`
   + `PostIndex`
     * `PostIndexItem`
 * `/users/userId`

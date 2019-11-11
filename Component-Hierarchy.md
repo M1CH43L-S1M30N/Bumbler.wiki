@@ -24,6 +24,10 @@
   + `PostShow`
 * `/posts/postId/edit`
   + `PostForm`
+* `/posts/postId/comments`
+  + `CommentIndex`
+* `/posts/postId/comments/:commentId`
+  + `CommentShow`
 
 ## Back End Routes
 ### Users
@@ -41,4 +45,8 @@
 ### Likes
 `POST /api/posts/:postId/likes` - likes a post
 `DELETE /api/posts/:postId/likes` - unlike a post
+### Comments
+`POST /api/posts/:postId/comments` - creates a comment
+`DELETE /api/posts/:postId/comments/commentId` - delete a comment
+
 

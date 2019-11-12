@@ -9,8 +9,10 @@
 * has many `posts`
 * has many `comments`
 * has many `likes`
-* has many `followers` through `follows`
-* has many `follows` through `follows`
+* has many `followers`
+* has many `followees`
+* has many `followingUsers` through `follower`
+* has many `followedUsers` through `followee`
 
 ## posts
 | column name | data type | details                   |
@@ -47,5 +49,5 @@
 |-------------|-----------|----------|
 | followerId  | integer   | not null |
 | followeeId  | integer   | not null |
-* has many `followers`
-* has many `followees`
+* belongs to `follower`
+* belongs to `followee`

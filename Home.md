@@ -1,6 +1,6 @@
 Welcome to the Bumbler wiki!
 
-[Bumbler Heroku](https://mlsbumbler.herokuapp.com/#/posts)
+[Bumbler Heroku](https://mlsbumbler.herokuapp.com/#/)
 
 + [MVP List](MVP-List)
 + [Schema](Schema)
